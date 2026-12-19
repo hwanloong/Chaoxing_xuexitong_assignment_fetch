@@ -1,2 +1,3 @@
 # Chaoxing_xuexitong_assignment_fetch
 Chaoxing_xuexitong_assignment_fetch
+本项目是超星学习通作业和考试消息抓取的最小示例，没有作弊功能且不支持作弊。
